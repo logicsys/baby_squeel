@@ -43,6 +43,7 @@ module BabySqueel
 end
 
 ActiveSupport.on_load :active_record do
+  BabySqueel::Join.include Polyamorous::TreeNode
   ::ActiveRecord::Base.extend BabySqueel::ActiveRecord::Base
   ::ActiveRecord::Relation.prepend BabySqueel::ActiveRecord::QueryMethods
   ::ActiveRecord::Relation.prepend BabySqueel::ActiveRecord::Calculations

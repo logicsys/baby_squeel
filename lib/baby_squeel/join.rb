@@ -4,8 +4,6 @@ module BabySqueel
   # traversing joins in ActiveRecord::Associations::JoinDependency::walk_tree,
   # Join#add_to_tree will be called.
   class Join
-    include Polyamorous::TreeNode
-
     def initialize(associations)
       @associations = associations
     end
