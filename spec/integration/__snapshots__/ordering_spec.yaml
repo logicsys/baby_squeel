@@ -12,5 +12,5 @@
   ON "authors"."id" = "posts"."author_id" ORDER BY ("authors"."id" - "posts"."id")
   DESC
 "#ordering orders on an aliased table 1": SELECT "posts".* FROM "posts" INNER JOIN
-  "authors" ON "authors"."id" = "posts"."author_id" INNER JOIN "posts" "posts_authors"
+  "authors" ON "authors"."id" = "posts"."author_id" INNER JOIN "posts" AS "posts_authors"
   ON "posts_authors"."author_id" = "authors"."id" ORDER BY "posts_authors"."id"
