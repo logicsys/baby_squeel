@@ -1,5 +1,10 @@
 ## [Unreleased]
 
+## [3.1.1] - 2026-07-14
+
+- Support ActiveRecord 8.1 (raise upper bound to < 8.2, alias syntax, nested join fixes)
+- 3.1.0 was never tagged; this is the first release of the 3.1 line
+
 ## [3.0.0] - 2023-11-20
 
 - Added support for ActiveRecord 7.1 (#125)
