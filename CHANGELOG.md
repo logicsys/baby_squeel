@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+## [3.1.2] - 2026-10-19
+
+- Allow ransack 5.x (constraint now >= 4.1, < 6). ransack 6 removed Polyamorous, which baby_squeel depends on.
+
 ## [3.1.1] - 2026-07-14
 
 - Support ActiveRecord 8.1 (raise upper bound to < 8.2, alias syntax, nested join fixes)
