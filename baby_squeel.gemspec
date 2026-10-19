@@ -22,7 +22,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'activerecord', '>= 6.1.5', '< 8.2'
   spec.add_dependency 'ransack', '>= 4.1', '< 6'
 
-  spec.add_development_dependency 'bundler', '~> 2'
+  spec.add_development_dependency 'bundler', '>= 2'
   spec.add_development_dependency 'rake', '~> 13.0'
   spec.add_development_dependency 'rspec', '~> 3.10'
   spec.add_development_dependency 'sqlite3', '>= 2.1'
