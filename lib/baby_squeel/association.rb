@@ -50,7 +50,7 @@ module BabySqueel
 
     # See Join#add_to_tree.
     def add_to_tree(hash)
-      polyamorous = Polyamorous::Join.new(
+      polyamorous = Ransack::ActiveRecord::Join.new(
         _reflection.name,
         _join,
         _polymorphic_klass

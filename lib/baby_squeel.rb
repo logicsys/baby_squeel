@@ -1,7 +1,8 @@
 require 'active_record'
 require 'active_record/relation'
-# Loading polyamorous from 'ransack' as of commit c9cc20de9 (post v2.3.2)
-require 'polyamorous/polyamorous'
+# ransack provides the outer and polymorphic join support (formerly
+# Polyamorous, under Ransack::ActiveRecord since ransack 6)
+require 'ransack'
 require 'baby_squeel/version'
 require 'baby_squeel/errors'
 require 'baby_squeel/active_record/base'
@@ -43,7 +44,7 @@ module BabySqueel
 end
 
 ActiveSupport.on_load :active_record do
-  BabySqueel::Join.include Polyamorous::TreeNode
+  BabySqueel::Join.include Ransack::ActiveRecord::TreeNode
   ::ActiveRecord::Base.extend BabySqueel::ActiveRecord::Base
   ::ActiveRecord::Relation.prepend BabySqueel::ActiveRecord::QueryMethods
   ::ActiveRecord::Relation.prepend BabySqueel::ActiveRecord::Calculations

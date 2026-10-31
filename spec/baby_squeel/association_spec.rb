@@ -69,14 +69,14 @@ describe BabySqueel::Association do
       hash.keys.first
     end
 
-    it 'builds a Polyamorous::Join' do
+    it 'builds a Ransack::ActiveRecord::Join' do
       join = make_tree(association)
       expect(join.name).to eq(:posts)
       expect(join.type).to eq(Arel::Nodes::InnerJoin)
       expect(join.klass).to be_nil
     end
 
-    it 'builds a Polyamorous::Join (for outer)' do
+    it 'builds a Ransack::ActiveRecord::Join (for outer)' do
       join = make_tree(association.outer)
       expect(join.name).to eq(:posts)
       expect(join.type).to eq(Arel::Nodes::OuterJoin)

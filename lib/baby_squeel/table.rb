@@ -96,7 +96,7 @@ module BabySqueel
     # 2. Implicit join without using an outer join. In this case, we'll just
     #    give a hash to Active Record, and join the normal way.
     # 3. Implicit join using an outer join. In this case, we need to use
-    #    Polyamorous to build the join. We'll return a Join.
+    #    Ransack's join extensions to build the join. We'll return a Join.
     #
     def _arel(associations = [])
       if _on
