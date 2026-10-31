@@ -1,5 +1,10 @@
 ## [Unreleased]
 
+## [4.0.0] - 2026-10-31
+
+- Support ransack 6, which moved Polyamorous's join extensions to Ransack::ActiveRecord. baby_squeel now requires ransack ~> 6.0 and loads all of ransack, so models also get ransack's class methods (`ransack`, `ransacker`, ...).
+- Require ActiveRecord >= 7.2, as ransack 6 does.
+
 ## [3.1.2] - 2026-10-19
 
 - Allow ransack 5.x (constraint now >= 4.1, < 6). ransack 6 removed Polyamorous, which baby_squeel depends on.
